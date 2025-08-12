@@ -1,0 +1,24 @@
+body{
+    height: 100vh;
+   
+    background-repeat: no-repeat;
+}
+input, select{
+    padding: 5px;
+    border-radius: 10px;
+}
+button{
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+}
+.cositos{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    text-align: center;
+    font-size: 2rem;
+}
